@@ -1,0 +1,21 @@
+# Ambientes virtuais e caches do Python
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
+/.aws/
+/.codex/
+
+# Arquivos gerados e metadados do macOS
+/output/
+/tmp/
+.DS_Store
